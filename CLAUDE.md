@@ -81,7 +81,7 @@ All content pages use TOML front matter (`+++`) with: `description`, `date`, `au
 
 ## Work Notes (`note/`)
 
-Every non-trivial task should leave a self-contained note under `note/` so future sessions can reconstruct **why** the work was done, **what** was decided, **what** happened, and **what** is left. (Hugo only renders `content/`, so `note/` does not appear on the public site.)
+Every non-trivial task should leave a self-contained note under `note/` so future sessions can reconstruct **why** the work was done, **what** was decided, **what** happened, and **what** is left. (Hugo only renders `content/`, so `note/` does not appear on the public site. `note/` is also listed in `.gitignore`, so notes stay local and are not pushed to GitHub — do not force-add them.)
 
 ### Naming Convention
 
@@ -165,5 +165,5 @@ Lessons learned, follow-ups, unresolved items.
 
 - **Do not rewrite or restructure existing notes** — preserve historical formats as-is.
 - **Do not paste large log dumps** into notes. Reference file paths instead.
-- **Do not include any draft or unpublished personal information** that should not be public — even though `note/` is excluded from the Hugo build, the repo is public on GitHub.
+- **Do not include any draft or unpublished personal information** that should not be public — `note/` is git-ignored and excluded from the Hugo build, but the repo itself is public on GitHub, so keep notes safe to expose in case one is ever committed by mistake.
 - Headers, keywords, and code blocks should remain in English; prose may be in Japanese.
