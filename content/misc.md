@@ -5,6 +5,13 @@ author = "Kazuki Motohashi"
 thumbnail= "images/thumbnail4.jpg"
 +++
 
+# Professional Service
+
+- Co-organizer, [J-TREE (Japan-Tokyo Resource and Environmental Economics) Seminar Series](https://sites.google.com/view/j-tree/english), 2024–present
+
+- Organized the J-TREE International Workshop at Hitotsubashi University, October 5, 2026 [[program]](https://kazukimotohashi.github.io/misc/J-TREE_InternationalWS_261005.pdf)
+
+
 # Notes on Research
 
 - Article on JADE (Japanese Association for Development Economics) Letter No.7 "Environment and Health in Developing Countries" (p.7-13) [[link]](http://www.jade.gr.jp/JL/JL_007.pdf)

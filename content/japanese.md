@@ -72,6 +72,7 @@ Email：[kazuki.motohashi@r.hit-u.ac.jp](mailto:kazuki.motohashi@r.hit-u.ac.jp)
 ## 外部活動
 
 {{< activity-grid >}}
+{{< activity cat="other" type="活動" year="2024〜" title="J-TREE（Japan-Tokyo Resource and Environmental Economics）セミナー　共同主催者" source="環境・資源経済学のセミナーシリーズ" link="https://sites.google.com/view/j-tree/home" >}}
 {{< activity cat="other" type="活動" year="2024〜" title="国際ロータリー第2750地区ロータリー財団学友会　幹事" >}}
 {{< activity cat="other" type="活動" year="2022〜" title="アークレブ・アカデミア・ストラテジスト・ネットワーク（AASN）に参画" link="https://www.arclev.co.jp/aasn/" >}}
 {{< activity cat="other" type="活動" year="2022〜" title="NPO法人結び手：インドの教育プロジェクト等のモニタリングや評価で協力" link="https://www.musubite.org/" >}}
