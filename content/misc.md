@@ -7,7 +7,7 @@ thumbnail= "images/thumbnail4.jpg"
 
 # Professional Service
 
-- Co-organizer, [J-TREE (Japan-Tokyo Resource and Environmental Economics) Seminar Series](https://sites.google.com/view/j-tree/english), 2024–present
+- Co-organizer, [J-TREE (Japan-Tokyo Resource and Environmental Economics) Seminar Series](https://sites.google.com/view/j-tree/english), 2024-present
 
 - Organized the J-TREE International Workshop at Hitotsubashi University, October 5, 2026 [[program]](https://kazukimotohashi.github.io/misc/J-TREE_InternationalWS_261005.pdf)
 
